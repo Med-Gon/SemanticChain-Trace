@@ -1,0 +1,190 @@
+{
+ "n_events": 1221,
+ "accept_threshold": 0.8,
+ "class_sizes": {
+  "clean": 500,
+  "clean_noimg": 100,
+  "diseased": 221,
+  "invalid": 100,
+  "ledger_down": 100,
+  "grade_lie": 100,
+  "duplicate": 100
+ },
+ "flag_rates": {
+  "linear": {
+   "per_class": {
+    "clean": 0.0,
+    "clean_noimg": 0.0,
+    "diseased": 0.905,
+    "invalid": 1.0,
+    "ledger_down": 1.0,
+    "grade_lie": 1.0,
+    "duplicate": 0.04
+   },
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.8116
+  },
+  "noncomp": {
+   "per_class": {
+    "clean": 0.0,
+    "clean_noimg": 0.0,
+    "diseased": 0.905,
+    "invalid": 1.0,
+    "ledger_down": 1.0,
+    "grade_lie": 1.0,
+    "duplicate": 1.0
+   },
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.9662
+  },
+  "min": {
+   "per_class": {
+    "clean": 0.002,
+    "clean_noimg": 0.0,
+    "diseased": 0.9638,
+    "invalid": 1.0,
+    "ledger_down": 1.0,
+    "grade_lie": 1.0,
+    "duplicate": 1.0
+   },
+   "false_flag_rate_clean": 0.0017,
+   "detection_rate_faults": 0.9871
+  },
+  "geo": {
+   "per_class": {
+    "clean": 0.0,
+    "clean_noimg": 0.0,
+    "diseased": 0.9321,
+    "invalid": 1.0,
+    "ledger_down": 1.0,
+    "grade_lie": 1.0,
+    "duplicate": 1.0
+   },
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.9758
+  }
+ },
+ "sensitivity": {
+  "linear|blockchain|x0.8": {
+   "flag_rate": 0.4177,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 6
+  },
+  "linear|blockchain|x1.2": {
+   "flag_rate": 0.3825,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 37
+  },
+  "linear|bridge|x0.8": {
+   "flag_rate": 0.3481,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 87
+  },
+  "linear|bridge|x1.2": {
+   "flag_rate": 0.4087,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 5
+  },
+  "linear|ai|x0.8": {
+   "flag_rate": 0.407,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 9
+  },
+  "linear|ai|x1.2": {
+   "flag_rate": 0.3825,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 49
+  },
+  "linear|semantic|x0.8": {
+   "flag_rate": 0.412,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 7
+  },
+  "linear|semantic|x1.2": {
+   "flag_rate": 0.4095,
+   "base_flag_rate": 0.4128,
+   "decision_flips": 48
+  },
+  "noncomp|blockchain|x0.8": {
+   "flag_rate": 0.4939,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 3
+  },
+  "noncomp|blockchain|x1.2": {
+   "flag_rate": 0.4889,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 3
+  },
+  "noncomp|bridge|x0.8": {
+   "flag_rate": 0.4939,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 3
+  },
+  "noncomp|bridge|x1.2": {
+   "flag_rate": 0.4898,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 2
+  },
+  "noncomp|ai|x0.8": {
+   "flag_rate": 0.4848,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 8
+  },
+  "noncomp|ai|x1.2": {
+   "flag_rate": 0.4963,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 6
+  },
+  "noncomp|semantic|x0.8": {
+   "flag_rate": 0.4939,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 3
+  },
+  "noncomp|semantic|x1.2": {
+   "flag_rate": 0.4898,
+   "base_flag_rate": 0.4914,
+   "decision_flips": 2
+  }
+ },
+ "threshold_sweep": {
+  "linear|0.6": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.0
+  },
+  "noncomp|0.6": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.9308
+  },
+  "linear|0.7": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.3156
+  },
+  "noncomp|0.7": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.9308
+  },
+  "linear|0.8": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.8116
+  },
+  "noncomp|0.8": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.9662
+  },
+  "linear|0.9": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.9871
+  },
+  "noncomp|0.9": {
+   "false_flag_rate_clean": 0.0,
+   "detection_rate_faults": 0.9871
+  }
+ },
+ "diseased_ai_score": {
+  "n": 221,
+  "mean": 0.2138,
+  "min": 0.0,
+  "max": 0.95,
+  "share_at_or_below_veto_0.3": 0.8054
+ }
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "label": "valid credential",
+  "python_verified": true,
+  "python_reason": "verified"
+ },
+ {
+  "label": "subject field altered (trustScore)",
+  "python_verified": false,
+  "python_reason": "bad signature"
+ },
+ {
+  "label": "subject field altered (region)",
+  "python_verified": false,
+  "python_reason": "bad signature"
+ },
+ {
+  "label": "issuance date altered",
+  "python_verified": false,
+  "python_reason": "bad signature"
+ },
+ {
+  "label": "proof options altered",
+  "python_verified": false,
+  "python_reason": "bad signature"
+ },
+ {
+  "label": "issuer and key swapped, old signature kept",
+  "python_verified": false,
+  "python_reason": "bad signature"
+ },
+ {
+  "label": "signature value corrupted",
+  "python_verified": false,
+  "python_reason": "bad signature"
+ },
+ {
+  "label": "re-signed by a key not matching the issuer",
+  "python_verified": false,
+  "python_reason": "issuer does not control verification method"
+ }
+]

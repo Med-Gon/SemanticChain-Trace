@@ -1,0 +1,58 @@
+[
+ {
+  "label": "valid credential",
+  "jsigs_verified": true,
+  "jsigs_error": "",
+  "vc_verified": true,
+  "vc_error": ""
+ },
+ {
+  "label": "subject field altered (trustScore)",
+  "jsigs_verified": false,
+  "jsigs_error": "Invalid signature.",
+  "vc_verified": false,
+  "vc_error": "Invalid signature."
+ },
+ {
+  "label": "subject field altered (region)",
+  "jsigs_verified": false,
+  "jsigs_error": "Invalid signature.",
+  "vc_verified": false,
+  "vc_error": "Invalid signature."
+ },
+ {
+  "label": "issuance date altered",
+  "jsigs_verified": false,
+  "jsigs_error": "Invalid signature.",
+  "vc_verified": false,
+  "vc_error": "Invalid signature."
+ },
+ {
+  "label": "proof options altered",
+  "jsigs_verified": false,
+  "jsigs_error": "Invalid signature.",
+  "vc_verified": false,
+  "vc_error": "Invalid signature."
+ },
+ {
+  "label": "issuer and key swapped, old signature kept",
+  "jsigs_verified": false,
+  "jsigs_error": "Invalid signature.",
+  "vc_verified": false,
+  "vc_error": "Invalid signature."
+ },
+ {
+  "label": "signature value corrupted",
+  "jsigs_verified": false,
+  "jsigs_error": "Invalid signature.",
+  "vc_verified": false,
+  "vc_error": "Invalid signature."
+ },
+ {
+  "label": "re-signed by a key not matching the issuer",
+  "jsigs_verified": true,
+  "jsigs_error": "",
+  "vc_verified": false,
+  "vc_error": "Credential issuer must match the verification method controller."
+ }
+]

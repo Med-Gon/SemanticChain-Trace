@@ -1,0 +1,72 @@
+@prefix : <http://semanticchain-trace.com/ontology/strawberry#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix epcis: <https://ref.gs1.org/epcis/> .
+@prefix schema: <https://schema.org/> .
+
+<http://semanticchain-trace.com/ontology/strawberry> rdf:type owl:Ontology ;
+    rdfs:comment "Ontology for Moroccan Strawberry Traceability - SemanticChain-Trace Project" ;
+    rdfs:label "Moroccan Strawberry Ontology" .
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://semanticchain-trace.com/ontology/strawberry#StrawberryBatch
+:StrawberryBatch rdf:type owl:Class ;
+    rdfs:subClassOf epcis:ObjectEvent ;
+    rdfs:comment "A specific batch of strawberries from a Moroccan farm." .
+
+###  http://semanticchain-trace.com/ontology/strawberry#MoroccanFarm
+:MoroccanFarm rdf:type owl:Class ;
+    rdfs:subClassOf schema:Farm ;
+    rdfs:comment "A farm located in Morocco (e.g., Larache, Moulay Bousselham)." .
+
+###  http://semanticchain-trace.com/ontology/strawberry#StrawberryVariety
+:StrawberryVariety rdf:type owl:Class ;
+    rdfs:comment "The variety of the strawberry (e.g., Festival, Fortuna, Sabrina)." .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://semanticchain-trace.com/ontology/strawberry#harvestDate
+:harvestDate rdf:type owl:DatatypeProperty ;
+    rdfs:domain :StrawberryBatch ;
+    rdfs:range xsd:dateTime .
+
+###  http://semanticchain-trace.com/ontology/strawberry#regionOrigin
+:regionOrigin rdf:type owl:DatatypeProperty ;
+    rdfs:domain :MoroccanFarm ;
+    rdfs:range xsd:string .
+
+###  http://semanticchain-trace.com/ontology/strawberry#brixValue
+:brixValue rdf:type owl:DatatypeProperty ;
+    rdfs:domain :StrawberryBatch ;
+    rdfs:range xsd:float ;
+    rdfs:comment "Sugar level (Brix) of the strawberry." .
+
+###  http://semanticchain-trace.com/ontology/strawberry#qualityGrade
+:qualityGrade rdf:type owl:DatatypeProperty ;
+    rdfs:domain :StrawberryBatch ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Quality grade determined by AI (e.g., Premium, Standard, Rejected)." .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://semanticchain-trace.com/ontology/strawberry#producedBy
+:producedBy rdf:type owl:ObjectProperty ;
+    rdfs:domain :StrawberryBatch ;
+    rdfs:range :MoroccanFarm .
+
+###  http://semanticchain-trace.com/ontology/strawberry#hasVariety
+:hasVariety rdf:type owl:ObjectProperty ;
+    rdfs:domain :StrawberryBatch ;
+    rdfs:range :StrawberryVariety .

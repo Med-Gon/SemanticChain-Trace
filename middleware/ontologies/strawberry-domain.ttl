@@ -1,0 +1,46 @@
+@prefix : <http://semanticchain-trace.com/ontology/strawberry-domain#> .
+@prefix core: <http://semanticchain-trace.com/ontology/core#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix schema: <https://schema.org/> .
+@prefix gr: <http://purl.org/goodrelations/v1#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+
+<http://semanticchain-trace.com/ontology/strawberry-domain> rdf:type owl:Ontology ;
+    owl:imports <http://semanticchain-trace.com/ontology/core> ;
+    rdfs:comment "Domain-specific ontology for Moroccan Strawberry." .
+
+# Domain Classes (F2.3)
+:MoroccanStrawberry rdf:type owl:Class ;
+    rdfs:subClassOf core:Product ;
+    owl:equivalentClass schema:Product ; # Alignment (F2.4)
+    rdfs:label "Fraise du Maroc" .
+
+:StrawberryLot rdf:type owl:Class ;
+    rdfs:subClassOf core:Lot ;
+    rdfs:label "Lot de Fraises" .
+
+:FermeAgricole rdf:type owl:Class ;
+    rdfs:subClassOf core:Location ;
+    owl:equivalentClass schema:Farm . # Alignment (F2.4)
+
+# Domain Specific Properties
+:brixLevel rdf:type owl:DatatypeProperty ;
+    rdfs:domain :StrawberryLot ;
+    rdfs:range xsd:float ;
+    rdfs:comment "Taux de sucre de la fraise." .
+
+:variety rdf:type owl:DatatypeProperty ;
+    rdfs:domain :StrawberryLot ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Variété (Sabrina, Fortuna, etc.)." .
+
+:isExportable rdf:type owl:DatatypeProperty ;
+    rdfs:domain :StrawberryLot ;
+    rdfs:range xsd:boolean .
+
+# External Alignments (F2.4)
+core:Location owl:sameAs geo:Feature .
+core:Transaction owl:sameAs gr:BusinessEntity .

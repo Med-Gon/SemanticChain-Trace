@@ -1,0 +1,68 @@
+{
+ "reps": 5,
+ "micro": {
+  "signature_eip191": {
+   "mean_ms": 0.547,
+   "sd_ms": 0.097
+  },
+  "mapping_original_jinja": {
+   "mean_ms": 5.723,
+   "sd_ms": 3.525
+  },
+  "trust_engine_original": {
+   "mean_ms": 6.73,
+   "sd_ms": 0.268
+  }
+ },
+ "reasoner": [
+  {
+   "batches": 10,
+   "input_triples": 52,
+   "inferred": 20,
+   "mean_ms": 71.3,
+   "sd_ms": 2.2
+  },
+  {
+   "batches": 50,
+   "input_triples": 252,
+   "inferred": 100,
+   "mean_ms": 108.6,
+   "sd_ms": 41.5
+  },
+  {
+   "batches": 100,
+   "input_triples": 502,
+   "inferred": 200,
+   "mean_ms": 127.2,
+   "sd_ms": 36.4
+  },
+  {
+   "batches": 200,
+   "input_triples": 1002,
+   "inferred": 400,
+   "mean_ms": 184.4,
+   "sd_ms": 49.1
+  },
+  {
+   "batches": 500,
+   "input_triples": 2502,
+   "inferred": 1000,
+   "mean_ms": 316.0,
+   "sd_ms": 33.5
+  },
+  {
+   "batches": 1000,
+   "input_triples": 5002,
+   "inferred": 2000,
+   "mean_ms": 454.2,
+   "sd_ms": 40.3
+  },
+  {
+   "batches": 2000,
+   "input_triples": 10002,
+   "inferred": 4000,
+   "mean_ms": 797.3,
+   "sd_ms": 51.4
+  }
+ ]
+}

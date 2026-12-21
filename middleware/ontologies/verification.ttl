@@ -1,0 +1,33 @@
+@prefix : <http://semanticchain-trace.com/ontology/verification#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sec: <https://w3id.org/security#> .
+
+<http://semanticchain-trace.com/ontology/verification> rdf:type owl:Ontology ;
+    rdfs:comment "Ontology for Verifiable Credentials and Decentralized Identifiers (VC/DID)." .
+
+:VerifiableCredential rdf:type owl:Class ;
+    rdfs:label "Verifiable Credential" .
+
+:DecentralizedIdentifier rdf:type owl:Class ;
+    rdfs:label "DID" .
+
+:issuer rdf:type owl:ObjectProperty ;
+    rdfs:domain :VerifiableCredential ;
+    rdfs:range :DecentralizedIdentifier .
+
+:proof rdf:type owl:ObjectProperty ;
+    rdfs:domain :VerifiableCredential ;
+    rdfs:range :Proof .
+
+:Proof rdf:type owl:Class .
+
+:signatureValue rdf:type owl:DatatypeProperty ;
+    rdfs:domain :Proof ;
+    rdfs:range xsd:string .
+
+:verificationStatus rdf:type owl:DatatypeProperty ;
+    rdfs:domain :VerifiableCredential ;
+    rdfs:range xsd:boolean .

@@ -1,0 +1,52 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix epcis: <https://ref.gs1.org/epcis/> .
+@prefix trace: <http://trace.com/strawberry#> .
+
+trace:Product a owl:Class ;
+    rdfs:label "Produit" ;
+    rdfs:comment "Entité physique tracée dans la chaîne (ex: Cacao, Fraise)" .
+
+trace:Lot a owl:Class ;
+    rdfs:label "Lot de Production" ;
+    rdfs:comment "Unité de regroupement de produits pour la traçabilité" .
+
+trace:Location a owl:Class ;
+    rdfs:label "Emplacement" ;
+    rdfs:comment "Lieu géographique (Parcelle, Entrepôt, Port)" .
+
+trace:Transaction a owl:Class ;
+    rdfs:label "Transaction" ;
+    rdfs:comment "Événement de transfert de propriété ou de responsabilité" .
+
+trace:HarvestEvent a owl:Class ;
+    rdfs:subClassOf trace:Transaction ;
+    rdfs:label "Événement de Récolte" ;
+    rdfs:comment "Capture initiale du produit à la source" .
+
+    trace:CertificationBio a owl:Class ;
+    rdfs:label "Certification Biologique" ;
+    rdfs:comment "Document prouvant la conformité aux standards bio européens." .
+
+trace:TestClass a owl:Class ;
+    rdfs:label "Classe de Test" ;
+    rdfs:comment "Classe utilisée pour tester la flexibilité de l'ontologie." .
+
+# ✅ Propriétés pour l'Intelligence Artificielle
+trace:aiQualityScore a owl:DatatypeProperty ;
+    rdfs:label "Score de Qualité IA" ;
+    rdfs:comment "Score de confiance généré par le modèle YOLOv8." ;
+    rdfs:range xsd:float .
+
+trace:aiAnalysisSummary a owl:DatatypeProperty ;
+    rdfs:label "Résumé d'Analyse IA" ;
+    rdfs:comment "Rapport textuel des anomalies détectées par l'IA." ;
+    rdfs:range xsd:string .
+
+trace:auditImage a owl:DatatypeProperty ;
+    rdfs:label "Image de l'Audit" ;
+    rdfs:comment "Preuve visuelle capturée lors de la récolte." ;
+    rdfs:range xsd:string .
+

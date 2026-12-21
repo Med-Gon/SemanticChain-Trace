@@ -1,0 +1,330 @@
+[
+ {
+  "label": "valid credential",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+   "validFrom": "2026-12-18T20:56:24Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Larache",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 1.0,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2026-12-18T20:56:24Z",
+    "verificationMethod": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z#z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z3fCReL25XwB38ffK5d8X6g8u8s9BsgaZdUgEXAQtXwqiAJWjwNGttKKjpuKYqKFu1pZHEvTyfv1zXXeMkBHu9Tg8"
+   }
+  }
+ },
+ {
+  "label": "subject field altered (trustScore)",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+   "validFrom": "2026-12-18T20:56:24Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Larache",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 0.2,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2026-12-18T20:56:24Z",
+    "verificationMethod": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z#z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z3fCReL25XwB38ffK5d8X6g8u8s9BsgaZdUgEXAQtXwqiAJWjwNGttKKjpuKYqKFu1pZHEvTyfv1zXXeMkBHu9Tg8"
+   }
+  }
+ },
+ {
+  "label": "subject field altered (region)",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+   "validFrom": "2026-12-18T20:56:24Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Souss-Massa",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 1.0,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2026-12-18T20:56:24Z",
+    "verificationMethod": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z#z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z3fCReL25XwB38ffK5d8X6g8u8s9BsgaZdUgEXAQtXwqiAJWjwNGttKKjpuKYqKFu1pZHEvTyfv1zXXeMkBHu9Tg8"
+   }
+  }
+ },
+ {
+  "label": "issuance date altered",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+   "validFrom": "2025-01-01T00:00:00Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Larache",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 1.0,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2026-12-18T20:56:24Z",
+    "verificationMethod": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z#z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z3fCReL25XwB38ffK5d8X6g8u8s9BsgaZdUgEXAQtXwqiAJWjwNGttKKjpuKYqKFu1pZHEvTyfv1zXXeMkBHu9Tg8"
+   }
+  }
+ },
+ {
+  "label": "proof options altered",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+   "validFrom": "2026-12-18T20:56:24Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Larache",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 1.0,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2025-01-01T00:00:00Z",
+    "verificationMethod": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z#z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z3fCReL25XwB38ffK5d8X6g8u8s9BsgaZdUgEXAQtXwqiAJWjwNGttKKjpuKYqKFu1pZHEvTyfv1zXXeMkBHu9Tg8"
+   }
+  }
+ },
+ {
+  "label": "issuer and key swapped, old signature kept",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkwVDfCg9LbbY6xjH3EZk8YSFQZujV5Y4y1ZWeER9tDiN3",
+   "validFrom": "2026-12-18T20:56:24Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Larache",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 1.0,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2026-12-18T20:56:24Z",
+    "verificationMethod": "did:key:z6MkwVDfCg9LbbY6xjH3EZk8YSFQZujV5Y4y1ZWeER9tDiN3#z6MkwVDfCg9LbbY6xjH3EZk8YSFQZujV5Y4y1ZWeER9tDiN3",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z3fCReL25XwB38ffK5d8X6g8u8s9BsgaZdUgEXAQtXwqiAJWjwNGttKKjpuKYqKFu1pZHEvTyfv1zXXeMkBHu9Tg8"
+   }
+  }
+ },
+ {
+  "label": "signature value corrupted",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+   "validFrom": "2026-12-18T20:56:24Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Larache",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 1.0,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2026-12-18T20:56:24Z",
+    "verificationMethod": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z#z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z3fCReL25XwB38ffK5d8X6g8u8s9BsgaZdUgEXAQtXwqiAJWjwNGttKKjpuKYqKFu1pZHEvTyfv1zXXeMkBHu9TA8"
+   }
+  }
+ },
+ {
+  "label": "re-signed by a key not matching the issuer",
+  "vc": {
+   "@context": [
+    "https://www.w3.org/ns/credentials/v2"
+   ],
+   "type": [
+    "VerifiableCredential",
+    "StrawberryLotCredential"
+   ],
+   "issuer": "did:key:z6MkvDqGT54cXesYGvABpF1UapVNwjCqRcafi4Px6Thv5T3Z",
+   "validFrom": "2026-12-18T20:56:24Z",
+   "credentialSubject": {
+    "id": "http://semanticchain-trace.com/data/lot/LOT-2026-001",
+    "batchId": "LOT-2026-001",
+    "farm": "Coop Larache",
+    "region": "Larache",
+    "brix": 7.8,
+    "aiQualityScore": null,
+    "aiMethod": null,
+    "trustScore": 1.0,
+    "trustComponents": {
+     "blockchain": 1.0,
+     "bridge": 1.0,
+     "semantic": 1.0
+    },
+    "eventDigest": "85352d4dbf8b8393024d001ac704043f73fb2985c0de3a24b9013217a6433ef6"
+   },
+   "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-jcs-2022",
+    "created": "2026-12-18T20:56:24Z",
+    "verificationMethod": "did:key:z6MkwVDfCg9LbbY6xjH3EZk8YSFQZujV5Y4y1ZWeER9tDiN3#z6MkwVDfCg9LbbY6xjH3EZk8YSFQZujV5Y4y1ZWeER9tDiN3",
+    "proofPurpose": "assertionMethod",
+    "@context": [
+     "https://www.w3.org/ns/credentials/v2"
+    ],
+    "proofValue": "z36ziTixUEUKtJM4eK8JQFjT6fDo1UYYPyEyRaNufLHXzvrPpxHZDzDPEs2gUCwiYsd8GJhaK7rK5QHFK3nQdEKWB"
+   }
+  }
+ }
+]

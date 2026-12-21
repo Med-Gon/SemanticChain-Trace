@@ -1,0 +1,172 @@
+{
+ "yolov8n": {
+  "agg": {
+   "precision": [
+    0.8032,
+    0.0298
+   ],
+   "recall": [
+    0.7715,
+    0.0341
+   ],
+   "f1": [
+    0.7862,
+    0.0066
+   ],
+   "map50": [
+    0.8063,
+    0.0095
+   ],
+   "map50_95": [
+    0.5924,
+    0.0031
+   ],
+   "infer_ms": [
+    1.6633,
+    0.0839
+   ],
+   "train_min": [
+    14.5667,
+    0.8145
+   ]
+  },
+  "per_class_mean_P_R_AP50_AP": {
+   "angular_leafspot": [
+    0.832,
+    0.692,
+    0.747,
+    0.538
+   ],
+   "anthracnose_fruit_rot": [
+    0.699,
+    0.726,
+    0.744,
+    0.399
+   ],
+   "blossom_blight": [
+    0.737,
+    1.0,
+    0.8,
+    0.669
+   ],
+   "gray_mold": [
+    0.76,
+    0.874,
+    0.885,
+    0.553
+   ],
+   "leaf_spot": [
+    0.854,
+    0.63,
+    0.755,
+    0.627
+   ],
+   "powdery_mildew_fruit": [
+    0.908,
+    0.628,
+    0.802,
+    0.555
+   ],
+   "powdery_mildew_leaf": [
+    0.833,
+    0.851,
+    0.911,
+    0.806
+   ]
+  },
+  "ap50_sd": {
+   "angular_leafspot": 0.025,
+   "anthracnose_fruit_rot": 0.06,
+   "blossom_blight": 0.015,
+   "gray_mold": 0.009,
+   "leaf_spot": 0.016,
+   "powdery_mildew_fruit": 0.03,
+   "powdery_mildew_leaf": 0.008
+  }
+ },
+ "yolov8s": {
+  "agg": {
+   "precision": [
+    0.8168,
+    0.0209
+   ],
+   "recall": [
+    0.7522,
+    0.0221
+   ],
+   "f1": [
+    0.7829,
+    0.0117
+   ],
+   "map50": [
+    0.8121,
+    0.0094
+   ],
+   "map50_95": [
+    0.6085,
+    0.0025
+   ],
+   "infer_ms": [
+    3.1733,
+    0.1358
+   ],
+   "train_min": [
+    24.2667,
+    1.115
+   ]
+  },
+  "per_class_mean_P_R_AP50_AP": {
+   "angular_leafspot": [
+    0.845,
+    0.639,
+    0.743,
+    0.566
+   ],
+   "anthracnose_fruit_rot": [
+    0.764,
+    0.715,
+    0.81,
+    0.423
+   ],
+   "blossom_blight": [
+    0.769,
+    1.0,
+    0.845,
+    0.712
+   ],
+   "gray_mold": [
+    0.778,
+    0.888,
+    0.874,
+    0.572
+   ],
+   "leaf_spot": [
+    0.852,
+    0.623,
+    0.754,
+    0.637
+   ],
+   "powdery_mildew_fruit": [
+    0.873,
+    0.568,
+    0.767,
+    0.541
+   ],
+   "powdery_mildew_leaf": [
+    0.837,
+    0.832,
+    0.892,
+    0.81
+   ]
+  },
+  "ap50_sd": {
+   "angular_leafspot": 0.02,
+   "anthracnose_fruit_rot": 0.023,
+   "blossom_blight": 0.015,
+   "gray_mold": 0.007,
+   "leaf_spot": 0.013,
+   "powdery_mildew_fruit": 0.048,
+   "powdery_mildew_leaf": 0.009
+  }
+ }
+}
